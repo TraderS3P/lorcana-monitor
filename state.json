@@ -300,6 +300,9 @@
   "Face to Face Games::Disney Lorcana: Into the Inklands - Booster Box - French::Default Title": false,
   "Face to Face Games::Disney Lorcana: Into the Inklands - Two Booster Boxes Bundle::Default Title": false,
   "Face to Face Games::Disney Lorcana: Shimmering Skies - Duo Booster Box & Illumineer's Trove Bundle::Default Title": false,
+  "Hobbiesville (Lorcana)::Disney Lorcana: Hyperia City - Trove::Default Title": true,
+  "Hobbiesville (Lorcana)::Disney Lorcana: Hyperia City - Booster Box::Default Title": true,
+  "Hobbiesville (Lorcana)::Disney Lorcana Attack Of The Vine Trove::Default Title": true,
   "Hobbiesville (Lorcana)::Disney Lorcana: Cosmic Quest Trove (Pre Order)::Default Title": false,
   "Hobbiesville (Lorcana)::Disney Lorcana: Two-Player Starter Set - Technically Terrific & Madcap Whimsy::Default Title": true,
   "Hobbiesville (Lorcana)::Disney Lorcana: Illumineer's Quest - The Great Hunny Rescue::Default Title": true,
@@ -326,9 +329,6 @@
   "Hobbiesville (Lorcana)::Disney Lorcana: Beast Gift Set::Default Title": false,
   "Hobbiesville (Lorcana)::Disney Lorcana: Into the Inkdark - Booster Box (Pre Order)::Default Title": false,
   "Hobbiesville (Lorcana)::Disney Lorcana: Wilds Unknown - Booster Pack::Default Title": false,
-  "Hobbiesville (Lorcana)::Disney Lorcana: Hyperia City - Trove::Default Title": false,
-  "Hobbiesville (Lorcana)::Disney Lorcana: Hyperia City - Booster Box::Default Title": false,
-  "Hobbiesville (Lorcana)::Disney Lorcana Attack Of The Vine Trove::Default Title": false,
   "Hobbiesville (Lorcana)::Disney Lorcana Attack Of The Vine Booster Box::Default Title": false,
   "Hobbiesville (Lorcana)::Disney Lorcana Wilds Unknown Buzz Lightyear & Elastigirl 2-Player Starter Deck::Default Title": false,
   "Hobbiesville (Lorcana)::Disney Lorcana Wilds Unknown Illumineers Trove::Default Title": false,
@@ -645,6 +645,5 @@
   "Infinity Cards (Riftbound)::Riftbound - Origins - Booster Box::Default Title": false,
   "Infinity Cards (Riftbound)::Riftbound - Gift of the Rift Bundle::Default Title": true,
   "Infinity Cards (Riftbound)::Riftbound - Vendetta - Showdown Deck - Zed vs Shen::Default Title": true,
-  "Infinity Cards (Riftbound)::Riftbound - Radiance - Evelynn vs Seraphine Showdown Deck::Default Title": true,
-  "Infinity Cards (Riftbound)::Riftbound - Legacy - Booster Box (Pre-Order)::Default Title": true
+  "Infinity Cards (Riftbound)::Riftbound - Radiance - Evelynn vs Seraphine Showdown Deck::Default Title": true
 }
